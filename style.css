@@ -1,0 +1,53 @@
+
+.container {
+    text-align: center;
+    align-items: center;
+    padding: 200px;
+}
+
+.timer {
+    font-size: 65px;
+    color: blue;
+    padding: 10px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.button .start {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.button .start:active {
+    transform: scale(1.1);
+}
+
+.button .stop {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.button .stop:active {
+    transform: scale(1.1);
+}
+
+.button .reset {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.button .reset:active {
+    transform: scale(1.1);
+}
